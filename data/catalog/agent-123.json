@@ -1,0 +1,49 @@
+{
+  "agentId": "agent-123",
+  "lastReceiptHash": "7f5cfe074f8b435d2b379144863112f1134e119dfdf72ad0757600fc92ba3c34",
+  "summaries": [
+    {
+      "memoryId": "mem_cd3cdec7-3bc6-496a-b4f9-f911414664ef",
+      "agentId": "agent-123",
+      "kind": "fact",
+      "textPreview": "User wants decentralized AI memory with receipts",
+      "tags": [
+        "memory",
+        "audit"
+      ],
+      "source": "api",
+      "observedAt": "2026-03-25T18:56:20.605Z",
+      "createdAt": "2026-03-25T18:56:20.605Z",
+      "contentHash": "1c2b40c189430925f5aba48ada4486b5d424c5e2cdb5642427ede23f4b2d7523",
+      "objectKey": "agents/agent-123/memories/mem_cd3cdec7-3bc6-496a-b4f9-f911414664ef.json",
+      "objectUrl": "file:///mnt/data/demem/data/blobs/agents/agent-123/memories/mem_cd3cdec7-3bc6-496a-b4f9-f911414664ef.json",
+      "objectProvider": "local",
+      "objectEtag": "17447d913f786d786d282cd98dd7004002d11f543e62654e16269d6c4f8f9979",
+      "receiptHash": "7f5cfe074f8b435d2b379144863112f1134e119dfdf72ad0757600fc92ba3c34",
+      "previousReceiptHash": null,
+      "anchor": {
+        "anchorDriver": "local",
+        "anchored": true,
+        "anchoredAt": "2026-03-25T18:56:20.609Z",
+        "receiptHash": "7f5cfe074f8b435d2b379144863112f1134e119dfdf72ad0757600fc92ba3c34",
+        "txHash": "38faf83ff715a0b4298a61a4070f10e200c1e31b596f9302d0b1bd2f8496d65f",
+        "metadata": {
+          "logPath": "/mnt/data/demem/data/anchor-log.ndjson"
+        }
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "receiptId": "receipt_26c748d8-b943-4a67-9f30-0f41c1d1435c",
+      "receiptHash": "7f5cfe074f8b435d2b379144863112f1134e119dfdf72ad0757600fc92ba3c34",
+      "previousReceiptHash": null,
+      "agentId": "agent-123",
+      "memoryId": "mem_cd3cdec7-3bc6-496a-b4f9-f911414664ef",
+      "objectKey": "agents/agent-123/memories/mem_cd3cdec7-3bc6-496a-b4f9-f911414664ef.json",
+      "objectEtag": "17447d913f786d786d282cd98dd7004002d11f543e62654e16269d6c4f8f9979",
+      "contentHash": "1c2b40c189430925f5aba48ada4486b5d424c5e2cdb5642427ede23f4b2d7523",
+      "createdAt": "2026-03-25T18:56:20.608Z"
+    }
+  ]
+}
